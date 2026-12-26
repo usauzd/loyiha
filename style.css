@@ -1,0 +1,265 @@
+/* poppins-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 300;
+  src: url("../fonts/poppins-v24-latin-300.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/poppins-v24-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/poppins-v24-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/poppins-v24-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/poppins-v24-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 800;
+  src: url("../fonts/poppins-v24-latin-800.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 900;
+  src: url("../fonts/poppins-v24-latin-900.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+:root {
+  --first-color-alt: #d42b39;
+  --first-color: #dc3845;
+  --title-color: #282525;
+  --text-color: #5d5656;
+  --text-color-light: #918889;
+  --body-color: #fff;
+  --contenier-color: #fff;
+}
+.dark-mode {
+  --first-color-alt: #d42b39;
+  --first-color: #dc3845;
+  --title-color: #f3f2f2;
+  --text-color: #c2bdbd;
+  --text-color-light: #918889;
+  --body-color: #251819;
+  --contenier-color: #2f2223;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: var(--white-color);
+  font-family: "Poppins";
+}
+a {
+  text-decoration: none;
+}
+li {
+  list-style-type: none;
+}
+.section {
+  width: 100%;
+  margin: 0 auto;
+}
+.section.section-header {
+  background-color: var(--contenier-color);
+  position: relative;
+  z-index: 0;
+}
+.section-content {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 968px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+  margin-bottom: 198px;
+}
+.menus {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.logo img {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.menu,
+.logo a {
+  text-transform: capitalize;
+  color: var(--title-color);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.focus {
+  color: var(--first-color);
+  font-size: 16px;
+}
+.dark i {
+  color: var(--text-color);
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+.chris-img {
+  width: 500px;
+  height: 442px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+.header-texts {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  justify-content: center;
+  margin-bottom: -15px;
+}
+.btn {
+  width: fit-content;
+  padding: 16px 32px;
+  text-transform: capitalize;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  background-color: var(--first-color);
+  border: none;
+  border-radius: 64px;
+}
+.btns.btn {
+  padding: 20px 56px;
+  margin-top: 48px;
+}
+.header-title {
+  color: var(--title-color);
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 140%;
+  letter-spacing: 0%;
+  margin-bottom: 16px;
+}
+.text {
+  color: var(--text-color);
+  font-size: 15 px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.title {
+  color: var(--title-color);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: 72px;
+}
+.section.section-hero {
+  background-color: var(--contenier-color);
+  position: relative;
+  z-index: 1;
+  top: -80px;
+}
+.our {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--title-color);
+}
+.our-text {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--text-color);
+}
+.giving {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 128px;
+  margin-top: 56px;
+  margin-bottom: 32px;
+}
+.giv {
+  max-width: 142px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.giv-img {
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.giv-text {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
