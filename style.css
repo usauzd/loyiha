@@ -183,7 +183,7 @@ nav {
   border: none;
   border-radius: 64px;
 }
-.btns.btn {
+.btn.btns {
   padding: 20px 56px;
   margin-top: 48px;
 }
@@ -262,4 +262,34 @@ nav {
   flex-direction: column;
   justify-content: center;
   gap: 4px;
+}
+.sction.section-celebrate {
+  background-color: var(--body-color);
+  border: 1px solid red;
+}
+.celebrate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 88px;
+  padding: 52px 0;
+}
+.celebrate-texts {
+  width: 372px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: left;
+  justify-content: left;
+}
+.title.cele {
+  text-align: left;
+  margin-bottom: -16px;
+}
+.celebrate-img {
+  width: 450px;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
